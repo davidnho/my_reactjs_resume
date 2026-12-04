@@ -1,0 +1,333 @@
+{
+  "name": "Noel S. David",
+  "headline": "Data Engineer | SQL & ETL/ELT Specialist | Analytics Engineering",
+  "location": "San Fernando, Pampanga, Philippines",
+  "email": "noelsdavid@gmail.com",
+  "phone": "0929-343-6329",
+  "linkedin": "https://www.linkedin.com/in/noelsdavid",
+  "website": "https://cleandatasaas-95qo.vercel.app/",
+  "summary": "Data Engineer and SQL Developer with 7+ years of experience in data engineering, ETL development, data warehousing, and SQL-based data solutions. Strong background building and supporting data pipelines with SSIS, Informatica BDM, and Matillion, alongside advanced SQL development and practical Python for data processing and automation. Experienced in dimensional data modelling, data integration, production support, and delivering reliable datasets for reporting and analytics. Currently expanding analytics engineering capabilities through dbt, Airflow, Spark, and modern cloud data platforms.",
+  "skills": [
+    {
+      "group": "SQL & Programming",
+      "items": [
+        "SQL / T-SQL",
+        "Python",
+        "Pandas",
+        "NumPy",
+        "VBA"
+      ]
+    },
+    {
+      "group": "ETL / ELT & Transformation",
+      "items": [
+        "SSIS",
+        "Informatica BDM",
+        "Matillion",
+        "dbt Cloud (portfolio projects)",
+        "Apache Airflow"
+      ]
+    },
+    {
+      "group": "Data Warehousing & Modelling",
+      "items": [
+        "Data Warehousing",
+        "Dimensional Modelling",
+        "Fact & Dimension Tables",
+        "SCD Type 2 Concepts",
+        "Medallion Architecture"
+      ]
+    },
+    {
+      "group": "Cloud & Data Platforms",
+      "items": [
+        "AWS (S3)",
+        "Google Cloud (BigQuery)",
+        "Azure",
+        "Alibaba Cloud DataWorks"
+      ]
+    },
+    {
+      "group": "Databases & Big Data",
+      "items": [
+        "SQL Server",
+        "MySQL",
+        "PostgreSQL",
+        "Snowflake",
+        "BigQuery",
+        "MongoDB",
+        "OceanBase",
+        "Hive",
+        "Hadoop",
+        "Spark",
+        "DuckDB"
+      ]
+    },
+    {
+      "group": "BI, Streaming & Tools",
+      "items": [
+        "Power BI",
+        "SSRS",
+        "Tableau",
+        "Apache Kafka",
+        "Datadog",
+        "Git",
+        "GitHub Actions",
+        "Jira",
+        "VS Code"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "company": "LTI Mindtree (LTM)",
+      "client": "Procter & Gamble",
+      "role": "Senior Specialist – Data Engineering",
+      "period": "June 2026 – Present",
+      "bullets": [
+        "Support data extraction and reporting activities using Databricks and Power BI.",
+        "Work with Excel and macros, BRS reports, and data validation to support reporting accuracy.",
+        "Collaborate with stakeholders and support legacy SSIS/KNIME-related processes."
+      ],
+      "tools": [
+        "Databricks",
+        "Power BI",
+        "Excel",
+        "VBA / Macros",
+        "SSIS",
+        "KNIME"
+      ]
+    },
+    {
+      "company": "Ascendion",
+      "client": "GCash",
+      "role": "Data Engineer",
+      "period": "May 2025 – March 2026",
+      "bullets": [
+        "Developed and supported automated data workflows and complex SQL queries across large datasets using Alibaba Cloud DataWorks and MySQL.",
+        "Identified workflow automation opportunities and supported reliable execution of scheduled data pipelines.",
+        "Prepared technical requirements, data mappings, and workflow documentation for project delivery."
+      ],
+      "tools": [
+        "Alibaba Cloud DataWorks",
+        "Python",
+        "MySQL",
+        "OceanBase"
+      ]
+    },
+    {
+      "company": "Security Bank Corporation",
+      "role": "Real-Time Data Systems (RTDS) Engineer",
+      "period": "June 2024 – November 2024",
+      "bullets": [
+        "Supported real-time data pipelines and production data systems, troubleshooting Kafka consumers and SQL-based workflows to improve reliability.",
+        "Provided production support and monitored system health using Datadog."
+      ],
+      "tools": [
+        "MongoDB",
+        "SQL",
+        "Apache Kafka",
+        "Datadog",
+        "Jira"
+      ]
+    },
+    {
+      "company": "Collabera",
+      "client": "UnionBank of the Philippines",
+      "role": "ETL Developer",
+      "period": "October 2022 – August 2023",
+      "bullets": [
+        "Designed and developed ETL workflows using Informatica BDM and Hive for enterprise data warehouse solutions.",
+        "Gathered business requirements, prepared data-mapping documentation, and streamlined ETL jobs to support reporting accuracy and pipeline performance."
+      ],
+      "tools": [
+        "Informatica BDM",
+        "Hive",
+        "Spark",
+        "Hadoop",
+        "MySQL"
+      ]
+    },
+    {
+      "company": "ConnectOS",
+      "role": "Data Engineer",
+      "period": "April 2022 – August 2022",
+      "bullets": [
+        "Designed data pipelines for reporting and analytics and developed interactive Tableau and Excel dashboards for business users.",
+        "Contributed to ERDs, technical workflows, and process documentation."
+      ],
+      "tools": [
+        "Matillion ETL",
+        "Python",
+        "Snowflake",
+        "Tableau",
+        "dbt Cloud",
+        "Zoho CRM",
+        "VS Code"
+      ]
+    },
+    {
+      "company": "TOA Global",
+      "role": "Data Engineer",
+      "period": "December 2021 – March 2022",
+      "bullets": [
+        "Built and maintained ETL pipelines using SSIS and SQL Server; monitored pipeline health and resolved data-quality issues.",
+        "Maintained technical documentation for ETL jobs and workflows."
+      ],
+      "tools": [
+        "SSIS",
+        "SQL Server",
+        "JavaScript",
+        "SQL Server Management Studio",
+        "Trello"
+      ]
+    },
+    {
+      "company": "Cloudstaff",
+      "role": "Software Engineer / Data Engineer",
+      "period": "December 2019 – December 2021",
+      "bullets": [
+        "Developed and optimized SQL Server stored procedures, views, and functions to support business intelligence reporting.",
+        "Automated ETL/ELT processes using SSIS and Python; applied execution-plan analysis and indexing strategies to improve query and pipeline performance.",
+        "Prepared optimized datasets and data models for Power BI and Tableau dashboards."
+      ],
+      "tools": [
+        "SQL Server",
+        "SSRS",
+        "SSIS",
+        "BigQuery",
+        "Python",
+        "Tableau",
+        "Power BI",
+        "Excel"
+      ]
+    },
+    {
+      "company": "Dnata Travel Inc.",
+      "role": "Data Analyst",
+      "period": "August 2018 – December 2019",
+      "bullets": [
+        "Developed SSIS and Python ETL pipelines for data warehouse reporting and maintained SSRS reports using optimized SQL queries.",
+        "Delivered ad-hoc reports and Power BI dashboards and documented business and technical reporting requirements."
+      ],
+      "tools": [
+        "SQL Server",
+        "SSRS",
+        "SSIS",
+        "Python",
+        "Excel",
+        "Sisense",
+        "PostgreSQL",
+        "Salesforce"
+      ]
+    },
+    {
+      "company": "Cloudstaff",
+      "role": "Software Engineer",
+      "period": "June 2015 – August 2018",
+      "bullets": [
+        "Developed web application features and converted legacy desktop reports into responsive web-based interfaces.",
+        "Managed application deployments and coordinated with QA and Business Analysts to resolve issues and improve functionality."
+      ],
+      "tools": [
+        "CakePHP",
+        "jQuery",
+        "MySQL",
+        "Bootstrap",
+        "HTML5",
+        "REST APIs",
+        "RabbitMQ"
+      ]
+    },
+    {
+      "company": "Salmat Services",
+      "role": "SQL Programmer",
+      "period": "August 2011 – June 2015",
+      "bullets": [
+        "Developed and maintained SQL Server stored procedures, T-SQL scripts, and SSIS packages for production data processing and outbound data management.",
+        "Created automated data extraction scripts and SSRS reports for operational reporting."
+      ],
+      "tools": [
+        "SQL Server",
+        "SSRS",
+        "SSIS",
+        "T-SQL",
+        "Visual Basic"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Airflow + dbt JSON/DuckDB Pipeline",
+      "description": "Portfolio pipeline combining orchestration, dbt transformations, JSON source data, and DuckDB analytics.",
+      "url": "https://github.com/davidnho/airflow-dbt-json-duckdb",
+      "tags": [
+        "Python",
+        "Airflow",
+        "dbt",
+        "DuckDB",
+        "GitHub Actions"
+      ]
+    },
+    {
+      "name": "Earthquake Data Analysis",
+      "description": "PySpark project exploring and transforming real-world earthquake data for analytical insights.",
+      "url": "https://github.com/davidnho/spark_portfolio",
+      "tags": [
+        "PySpark",
+        "Python",
+        "Data Analysis"
+      ]
+    },
+    {
+      "name": "Simple Sales ETL Pipeline",
+      "description": "Automated ETL workflow demonstrating data extraction, transformation, and scheduled execution.",
+      "url": "https://github.com/davidnho/simple-sales-etl",
+      "tags": [
+        "Python",
+        "ETL",
+        "GitHub Actions"
+      ]
+    },
+    {
+      "name": "Customer Analysis Dashboard",
+      "description": "Interactive Tableau dashboard presenting customer analysis and business insights.",
+      "url": "https://public.tableau.com/views/CustomerAnalysis_17429185913110/Main?:showVizHome=no",
+      "tags": [
+        "Tableau",
+        "Data Visualization",
+        "Analytics"
+      ]
+    },
+    {
+      "name": "Resolvedesk",
+      "description": "Web application project demonstrating practical full-stack development.",
+      "url": "https://resolvedesk-eight.vercel.app/",
+      "tags": [
+        "ReactJS",
+        "Web Development"
+      ]
+    },
+    {
+      "name": "Power BI Coca-Cola Dashboard",
+      "description": "Business intelligence dashboard project focused on visual reporting and performance insights.",
+      "url": "",
+      "tags": [
+        "Power BI",
+        "Data Visualization"
+      ]
+    }
+  ],
+  "certifications": [
+    "Microsoft Fabric – DataCamp",
+    "Databricks – DataCamp / Coursera",
+    "Apache Spark – DataCamp / Coursera",
+    "Azure Data Factory – DataCamp"
+  ],
+  "education": {
+    "degree": "Bachelor of Science in Business Management",
+    "school": "University of the Philippines – Clarkfield, Pampanga",
+    "period": "1992 – 1996"
+  },
+  "earlierCareer": "Softsys Technology Management – Total Quality Engineer (2009–2011) | NCO Group Philippines – Reports Analyst (2008–2009) | Etelecare Global Solutions / AOL – Customer Care & Reports Analyst (2000–2008)"
+}
