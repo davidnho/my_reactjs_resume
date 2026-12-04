@@ -1,25 +1,16 @@
 import { useEffect, useState } from 'react'
-
-const fallback = {
-  name: 'Noel S. David',
-  headline: 'Data Engineer | SQL & ETL/ELT Specialist | Analytics Engineering',
-  location: 'San Fernando, Pampanga, Philippines',
-  email: 'noelsdavid@gmail.com',
-  linkedin: 'https://www.linkedin.com/in/noelsdavid',
-  summary: 'Data Engineer and SQL Developer with 7+ years of experience in data engineering, ETL development, data warehousing, and SQL-based data solutions.',
-  skills: [], experience: [], projects: [], certifications: [], education: {}
-}
+import fallback from './resume-fallback.json'
 
 export default function App() {
   const [resume, setResume] = useState(fallback)
-  const [status, setStatus] = useState('Loading resume…')
+  const [status, setStatus] = useState('Bundled resume data')
   useEffect(() => {
     const api = import.meta.env.VITE_API_URL
-    if (!api) { setStatus('Bundled profile preview'); return }
+    if (!api) return
     fetch(`${api.replace(/\/$/, '')}/api/resume`)
       .then(r => { if (!r.ok) throw new Error('API error'); return r.json() })
       .then(data => { setResume(data); setStatus('Live JSON data') })
-      .catch(() => setStatus('API unavailable — showing preview'))
+      .catch(() => setStatus('API unavailable — showing bundled resume'))
   }, [])
   return <main className="wrap">
     <header><a className="logo" href="#top">ND<span>.</span></a><nav><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav><button onClick={() => window.print()}>Save PDF ↗</button></header>
