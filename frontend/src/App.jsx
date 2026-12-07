@@ -121,7 +121,7 @@ export default function App() {
 
     <footer id="contact">
       <p className="eyebrow">06 / CONTACT</p><h2>Let's connect.</h2>
-      <p className="section-intro">Interested in data engineering, analytics, or a new opportunity? Reach out.</p>
+      <p className="section-intro">Interested in data engineering, analytics, or professional collaboration? Reach out.</p>
       <div className="social-links">
         <a className="cta" href={`mailto:${resume.email}`}>Email me ↗</a>
         {resume.linkedin && <a href={resume.linkedin} target="_blank" rel="noreferrer">LinkedIn ↗</a>}
