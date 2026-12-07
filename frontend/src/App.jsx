@@ -69,7 +69,6 @@ export default function App() {
     <section id="about">
       <p className="eyebrow">01 / ABOUT</p><h2>About me</h2>
       <p className="copy">{resume.summary}</p>
-      <p className="career-note">{resume.earlierCareer}</p>
     </section>
 
     <section id="skills">
