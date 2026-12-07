@@ -52,7 +52,7 @@ export default function App() {
     <section className="hero" id="top">
       <p className="eyebrow">DATA ENGINEERING · ANALYTICS · AUTOMATION</p>
       <h1>Building reliable data<br/><em>into better decisions.</em></h1>
-      <h2>{resume.name}</h2>
+      <div className="profile-photo-wrap"><img className="profile-photo" src="/profile.jpg" alt={`${resume.name} profile photo`} /></div><h2>{resume.name}</h2>
       <p className="lead">{resume.headline}</p>
       <p className="muted">⌖ {resume.location}</p>
       <div className="hero-actions"><a className="cta" href={`mailto:${resume.email}`}>Get in touch ↗</a><a className="text-link" href="#projects">Explore my work ↓</a></div>
