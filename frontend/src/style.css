@@ -17,7 +17,7 @@ button{cursor:pointer}
 .eyebrow{font:11px 'DM Mono',monospace;letter-spacing:1.5px;color:var(--accent)}
 .hero h1{font-size:clamp(43px,7vw,76px);line-height:1.08;letter-spacing:-3px;margin:25px 0}
 .hero h1 em{font-style:normal;color:#91a6c3}.light .hero h1 em{color:#526a86}
-.hero h2{font-size:22px;margin:28px 0 5px}.lead{font-size:17px;color:var(--muted)}
+.profile-photo-wrap{width:132px;height:132px;margin:0 0 24px;border-radius:50%;padding:4px;background:linear-gradient(135deg,var(--accent),#91a6c3);box-shadow:0 12px 34px #0004}.profile-photo{display:block;width:100%;height:100%;object-fit:cover;object-position:center 38%;border-radius:50%;border:3px solid var(--bg)}.hero h2{font-size:22px;margin:12px 0 5px}.lead{font-size:17px;color:var(--muted)}
 .muted,.status{color:var(--soft);font-size:12px}
 .cta{display:inline-block;background:var(--accent);color:#07131c;padding:12px 18px;border-radius:4px;text-decoration:none;font-size:12px;font-weight:800;margin:16px 0}
 .hero-actions{display:flex;align-items:center;gap:20px}.text-link{font-size:12px}
