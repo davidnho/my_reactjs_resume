@@ -270,13 +270,15 @@
       ]
     },
     {
-      "name": "Earthquake Data Analysis",
-      "description": "PySpark project exploring and transforming real-world earthquake data for analytical insights.",
+      "name": "Global Earthquake Analytics — PySpark",
+      "description": "End-to-end PySpark analytics project using USGS earthquake data, with Bronze–Silver–Gold transformations, data quality checks, and analytical outputs.",
       "url": "https://github.com/davidnho/spark_portfolio",
       "tags": [
         "PySpark",
-        "Python",
-        "Data Analysis"
+        "Apache Spark",
+        "Spark SQL",
+        "USGS API",
+        "Medallion Architecture"
       ]
     },
     {
@@ -315,6 +317,28 @@
       "tags": [
         "Power BI",
         "Data Visualization"
+      ]
+    },
+    {
+      "name": "Sales Analytics Excel Lab",
+      "description": "Excel-based sales analytics workbook demonstrating spreadsheet-based data organization, analysis, and business reporting. The downloadable workbook is available from the portfolio.",
+      "url": "https://davidnho.github.io/#projects",
+      "tags": [
+        "Microsoft Excel",
+        "Sales Analytics",
+        "Data Analysis",
+        "Reporting"
+      ]
+    },
+    {
+      "name": "Titanic Report — Survival Analysis",
+      "description": "Interactive Tableau report exploring the Kaggle Titanic training dataset through passenger-level analysis and visual exploration of survival patterns.",
+      "url": "https://public.tableau.com/views/TitanicReport_17418454225800/TitanicOverview?:showVizHome=no",
+      "tags": [
+        "Tableau",
+        "Kaggle",
+        "Data Visualization",
+        "Exploratory Data Analysis"
       ]
     }
   ],
