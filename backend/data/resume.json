@@ -302,15 +302,6 @@
       ]
     },
     {
-      "name": "Resolvedesk",
-      "description": "Web application project demonstrating practical full-stack development.",
-      "url": "https://resolvedesk-eight.vercel.app/",
-      "tags": [
-        "ReactJS",
-        "Web Development"
-      ]
-    },
-    {
       "name": "Power BI Coca-Cola Dashboard",
       "description": "Business intelligence dashboard project focused on visual reporting and performance insights.",
       "url": "",
