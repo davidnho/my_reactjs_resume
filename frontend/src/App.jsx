@@ -51,7 +51,7 @@ export default function App() {
 
     <section className="hero" id="top">
       <p className="eyebrow">DATA ENGINEERING · ANALYTICS · AUTOMATION</p>
-      <h1>Building reliable data<br/><em>into better decisions.</em></h1>
+      <h1>Reliable data.<br/><em>Better decisions.</em></h1>
       <div className="profile-photo-wrap"><img className="profile-photo" src="/profile.jpg" alt={`${resume.name} profile photo`} /></div><h2>{resume.name}</h2>
       <p className="lead">{resume.headline}</p>
       <p className="muted">⌖ {resume.location}</p>
